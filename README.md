@@ -1,6 +1,3 @@
-
-
-```markdown
 # ⚡ Async Web Fuzzer: High-Performance Directory Buster
 
 ## 📖 Overview
